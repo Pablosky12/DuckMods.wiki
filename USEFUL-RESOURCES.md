@@ -15,3 +15,5 @@
 [Making your own grenade](https://steamcommunity.com/sharedfiles/filedetails/?id=775942759)
 
 [Making Accurate collision boxes](https://steamcommunity.com/sharedfiles/filedetails/?id=1334141814)
+
+[No Bullshit guide to making hats](https://steamcommunity.com/sharedfiles/filedetails/?id=1435706096&searchtext=hats)
