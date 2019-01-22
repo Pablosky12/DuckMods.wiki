@@ -17,3 +17,7 @@
 [Making Accurate collision boxes](https://steamcommunity.com/sharedfiles/filedetails/?id=1334141814)
 
 [No Bullshit guide to making hats](https://steamcommunity.com/sharedfiles/filedetails/?id=1435706096&searchtext=hats)
+
+## Sprites
+
+https://www.dropbox.com/s/ds01xduan9vm2tf/Duck%20Game%20Sprites%20(Old).zip?dl=0&file_subpath=%2FDuck+Game+Sprites
